@@ -10,11 +10,11 @@ The following variables were used in the study:
   Dependent Variable:
     Exam Score
   Independent Variables:
-    Study hours
-    Sleep hours
-    Attendance percentage
-    Netflix hours
-    Social media hours
-    Exercise frequency
-    Part-time job (base level: no)
+    Study hours,
+    Sleep hours,
+    Attendance percentage,
+    Netflix hours,
+    Social media hours,
+    Exercise frequency,
+    Part-time job (base level: no),
     Extracurricular activities (base level: no)
